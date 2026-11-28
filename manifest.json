@@ -1,0 +1,14 @@
+
+{
+  "name": "زندگی من",
+  "short_name": "زندگی من",
+  "description": "دستیار هوشمند مدیریت زندگی شخصی",
+  "start_url": "/mesir1412/",
+  "scope": "/mesir1412/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "lang": "fa",
+  "dir": "rtl"
+}
